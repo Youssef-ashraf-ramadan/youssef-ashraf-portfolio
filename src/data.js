@@ -122,8 +122,8 @@ export const more = [
   },
   {
     slug: 'mohamedtask',
-    host: 'mohamedtask.infinityfreeapp.com',
-    url: 'https://mohamedtask.infinityfreeapp.com/',
+    host: 'mstier.com',
+    url: 'https://mstier.com/',
     meta: 'Data-centre design · Arabic / English · Live demo',
     title: 'MS Tier',
     text: 'Data-centre design tool: enter the room size and capacity and get a draft design across 19 systems — racks, power, cooling, fire suppression and security — with a bill of quantities, cost estimate and timeline, following TIA-942, Uptime Institute and NFPA.',
